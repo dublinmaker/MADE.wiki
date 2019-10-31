@@ -3,7 +3,7 @@
 ## Non-commercial
 ### Leinster
 * TOG.ie
-* [LoveLaceSpace](lovelacespace)
+* [LoveLaceSpace](LoveLaceSpace)
 * Southeast Makerspace
 * MakePort
 * Swords MakerSpace
