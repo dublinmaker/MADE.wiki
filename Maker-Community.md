@@ -10,7 +10,7 @@
 ### Ulster
 * Farset Labs
 ### Connacht
-* 091 Labbs
+* 091 Labb
 ### Munster
 * Sample Studios
 * Ennis Hacker Space (gone?)
@@ -25,5 +25,14 @@
 ## Public
 * Dun Laoghaire Lexicon Library
 * Chester Beatty Library
+
+### Putting in local Makerspaces
 * DCC Libraries
 * Fingal Libraries
+
+# Events
+## Leinster
+* [Dublin Maker](Dublin-Maker)
+* [Dublin Raspberry Pi Jam](Dublin-Raspberry-Pi-Jam)
+* [Coolest Projects](Coolest-Projects)
+* [NI Raspberry Pi Jam](NI-Raspberry-Pi-Jam)
